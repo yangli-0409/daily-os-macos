@@ -1405,7 +1405,7 @@ check(actionState.toastActionTitle == "撤销", "带撤销的提示按钮还是�
 let localAt = Date(timeIntervalSince1970: 1_000)
 let newerAt = Date(timeIntervalSince1970: 2_000)
 let olderAt = Date(timeIntervalSince1970: 500)
-let goodURL = "https://github.com/alexli-77/daily-os-macos/releases/latest"
+let goodURL = "https://github.com/yangli-0409/daily-os-macos/releases/latest"
 
 check(UpdateInfo.resolve(localCommit: "", localBuiltAt: localAt, manifestVersion: "0.1.20", manifestCommit: "zzz", manifestURL: goodURL, manifestDate: newerAt) == nil,
       "没构建戳的本机版不提示更新")

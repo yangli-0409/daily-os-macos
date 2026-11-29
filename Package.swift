@@ -6,7 +6,7 @@ import PackageDescription
 // `DailyOSCore` is everything that is not macOS-specific: the palette, the type
 // ramp, the components, the domain model, the fixture, and `AppState`. It
 // declares iOS support and contains no macOS-only API, so the iOS app
-// (github.com/alexli-77/daily-os-ios) can depend on this package and get the
+// (github.com/yangli-0409/daily-os-ios) can depend on this package and get the
 // same design system rather than a copy of it that drifts.
 //
 // `DailyOSMac` is the Mac app's own surface: the split-view shell, the eight

@@ -6,7 +6,7 @@
 `Sources/DailyOSCore/DesignSystem/`。两边不一致时以代码为准，并回来改这份文档。
 
 **范围**：这是两端共用的设计规范，跟 `DailyOSCore` 一起住在 macOS 仓库里。
-iOS 仓库（[alexli-77/daily-os-ios](https://github.com/alexli-77/daily-os-ios)）依赖同一个包、
+iOS 仓库（[yangli-0409/daily-os-ios](https://github.com/yangli-0409/daily-os-ios)）依赖同一个包、
 遵循同一份文档——**不要在那边复制一份**，一式两份的规范在第一次改色板时就会分家。
 §7 是两端差异清单，写在这里是为了让差异是一处明确的决定，而不是两边各自演化的结果。
 

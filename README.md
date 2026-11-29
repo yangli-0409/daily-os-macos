@@ -5,7 +5,7 @@ Daily OS 的 macOS 客户端：设计系统 + 八屏 + 菜单栏项，读你本�
 **这个仓库不包含后端。** 服务在 daily-os 服务仓库里，跑在你自己的机器上；这里是它的客户端。
 
 - 设计决策与 token：[DESIGN.md](DESIGN.md)
-- iOS 端：[daily-os-ios](https://github.com/alexli-77/daily-os-ios)
+- iOS 端：[daily-os-ios](https://github.com/yangli-0409/daily-os-ios)
 - 服务端与 Web 控制台：daily-os 服务仓库
 
 ---
@@ -19,7 +19,7 @@ Daily OS 的 macOS 客户端：设计系统 + 八屏 + 菜单栏项，读你本�
 | `DailyOSClient` | macOS + iOS | 本地服务的传输层、各端点解码器、`LiveAppState` |
 
 `DailyOSCore` 声明支持 iOS 且不含任何 macOS 专属 API，所以
-[daily-os-ios](https://github.com/alexli-77/daily-os-ios) 直接 SPM 依赖它，
+[daily-os-ios](https://github.com/yangli-0409/daily-os-ios) 直接 SPM 依赖它，
 两端共用**同一份**设计系统而不是各存一份副本。
 
 > 这个安排的代价：一个名字叫 `daily-os-macos` 的仓库同时是 iOS 端的依赖来源，读起来别扭。

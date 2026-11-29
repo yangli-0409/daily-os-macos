@@ -17,7 +17,7 @@
 set -euo pipefail
 cd "$(dirname "$0")/.."
 
-REPO_SLUG="${DAILY_OS_RELEASE_REPO:-alexli-77/daily-os-macos}"
+REPO_SLUG="${DAILY_OS_RELEASE_REPO:-yangli-0409/daily-os-macos}"
 
 echo "==> 构建并打包（scripts/package.sh）"
 scripts/package.sh

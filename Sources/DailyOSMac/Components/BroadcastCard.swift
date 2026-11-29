@@ -18,7 +18,7 @@ struct BroadcastCard: View {
 
   private enum LoadState { case loading, ready, failed }
 
-  private static let homeURL = URL(string: "https://alexli-77.github.io/daily-news-radar/")!
+  private static let homeURL = URL(string: "https://yangli-0409.github.io/daily-news-radar/")!
 
   var body: some View {
     Panel("今日 AI 播报") {
@@ -144,8 +144,8 @@ struct DailyBroadcast: Sendable {
   let publishedAt: Date?
   let items: [BroadcastItem]
 
-  private static let metaURL = URL(string: "https://alexli-77.github.io/daily-news-radar/data/daily-audio/latest.json")!
-  private static let digestURL = URL(string: "https://alexli-77.github.io/daily-news-radar/data/daily-audio/latest.md")!
+  private static let metaURL = URL(string: "https://yangli-0409.github.io/daily-news-radar/data/daily-audio/latest.json")!
+  private static let digestURL = URL(string: "https://yangli-0409.github.io/daily-news-radar/data/daily-audio/latest.md")!
 
   private struct Meta: Decodable {
     let publicAudioURL: String?

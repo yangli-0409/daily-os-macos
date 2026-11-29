@@ -16,7 +16,7 @@ public actor UpdateChecker {
   /// The manifest `scripts/release.sh` publishes. Raw main, so there is nothing
   /// to host and nothing to pay for — the release commit updating this file is
   /// the whole release channel.
-  private static let manifestURL = URL(string: "https://raw.githubusercontent.com/alexli-77/daily-os-macos/main/release/latest.json")!
+  private static let manifestURL = URL(string: "https://raw.githubusercontent.com/yangli-0409/daily-os-macos/main/release/latest.json")!
 
   public init() {}
 
